@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Image Text Extractor - Setup Guide</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .status {
+            background: #f0f9ff;
+            border-left: 4px solid #3b82f6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .status.success { background: #f0fdf4; border-color: #22c55e; }
+        .status.warning { background: #fffbeb; border-color: #f59e0b; }
+        .command {
+            background: #1e293b;
+            color: #10b981;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 10px 10px 0;
+            transition: transform 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .step {
+            background: #f8fafc;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #8b5cf6;
+        }
+        .step-number {
+            display: inline-block;
+            background: #8b5cf6;
+            color: white;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        .feature {
+            display: inline-block;
+            background: #e0e7ff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        ul {
+            margin: 15px 0 15px 30px;
+            line-height: 1.8;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e5e7eb;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Gemini Image Text Extractor</h1>
+        <p class="subtitle">Extract text from images using AI - Professional grade tool with Docker</p>
+
+        <div class="features">
+            <span class="feature">🐳 Docker Ready</span>
+            <span class="feature">⚡ Batch Processing</span>
+            <span class="feature">🎨 Beautiful UI</span>
+            <span class="feature">🔍 Search Files</span>
+            <span class="feature">📊 Rate Limit Safe</span>
+        </div>
+
+        <div class="status success">
+            <strong>✅ Installation Complete!</strong><br>
+            Your project is ready at: <code>C:\Users\Public\GeminiImageExtractor\</code>
+        </div>
+
+        <h2 style="margin-top: 30px;">📋 Quick Start</h2>
+        
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>Check Requirements</strong>
+            <ul>
+                <li>✅ Docker Desktop installed and running</li>
+                <li>✅ Node.js 16+ installed</li>
+                <li>✅ Internet connection (for Gemini API)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>Start the Application</strong>
+            <p>Open PowerShell and run:</p>
+            <div class="command">
+                cd C:\Users\Public\GeminiImageExtractor<br>
+                .\start.ps1
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>Open in Browser</strong>
+            <p>The app will automatically open at:</p>
+            <a href="http://localhost:3000" class="button" target="_blank">Open App →</a>
+            <a href="http://localhost:8000/docs" class="button" target="_blank">API Docs →</a>
+        </div>
+
+        <div class="status warning">
+            <strong>⚠️ Important:</strong> Make sure Docker Desktop is running before executing start.ps1
+        </div>
+
+        <h2 style="margin-top: 30px;">📖 Documentation</h2>
+        
+        <div style="margin: 20px 0;">
+            <p><strong>QUICKSTART.md</strong> - Fast setup guide (5 minutes)</p>
+            <p><strong>README.md</strong> - Complete documentation with all features</p>
+            <p><strong>PROJECT_SUMMARY.md</strong> - Overview of what was built</p>
+            <p><strong>ARCHITECTURE.md</strong> - Technical architecture diagrams</p>
+        </div>
+
+        <h2 style="margin-top: 30px;">🎯 How It Works</h2>
+        
+        <ol style="margin: 20px 0 20px 30px; line-height: 2;">
+            <li>Upload images through the web interface</li>
+            <li>Click "Run Extraction" button</li>
+            <li>App processes 4 images at a time (parallel)</li>
+            <li>Waits 60 seconds between batches (API rate limit)</li>
+            <li>Creates DOCX files with extracted text</li>
+            <li>Download or view results in the web UI</li>
+        </ol>
+
+        <h2 style="margin-top: 30px;">⚡ Key Features</h2>
+        
+        <ul>
+            <li><strong>Batch Processing:</strong> Process 4 images simultaneously</li>
+            <li><strong>Rate Limit Safe:</strong> Automatic 60-second delays</li>
+            <li><strong>Beautiful UI:</strong> Modern gradient design with animations</li>
+            <li><strong>File Management:</strong> Upload, view, download, delete</li>
+            <li><strong>Search:</strong> Quick search in both folders</li>
+            <li><strong>Docker:</strong> No Python installation needed</li>
+            <li><strong>One Command:</strong> Start everything with one script</li>
+            <li><strong>Matching Names:</strong> DOCX files match image names</li>
+        </ul>
+
+        <h2 style="margin-top: 30px;">🐛 Troubleshooting</h2>
+        
+        <div class="status">
+            <strong>If Docker won't start:</strong><br>
+            Make sure Docker Desktop is installed and running. Check system tray for Docker icon.
+        </div>
+
+        <div class="status">
+            <strong>If frontend won't start:</strong><br>
+            Run: <code>cd frontend && npm install</code> to install dependencies.
+        </div>
+
+        <div class="status">
+            <strong>If API gives errors:</strong><br>
+            Check internet connection and verify API key in backend/main.py
+        </div>
+
+        <h2 style="margin-top: 30px;">📊 Performance</h2>
+        
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+            <tr style="background: #f8fafc;">
+                <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb;">Images</th>
+                <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb;">Time</th>
+                <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb;">Batches</th>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">4 images</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">~15 seconds</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">1 batch</td>
+            </tr>
+            <tr style="background: #f8fafc;">
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">10 images</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">~3 minutes</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">3 batches</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">100 images</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">~25 minutes</td>
+                <td style="padding: 12px; border: 1px solid #e5e7eb;">25 batches</td>
+            </tr>
+        </table>
+
+        <div class="footer">
+            <p style="font-size: 1.2em; margin-bottom: 10px;">Made with ❤️ using React, FastAPI, Docker, and Google Gemini AI</p>
+            <p>Ready to extract text from thousands of images!</p>
+        </div>
+    </div>
+</body>
+</html>

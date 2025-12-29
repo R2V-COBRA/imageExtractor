@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: gemini-extractor-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./images:/app/images
+      - ./output:/app/output
+      - ./backend/main.py:/app/main.py
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    networks:
+      - gemini-network
+
+networks:
+  gemini-network:
+    driver: bridge
